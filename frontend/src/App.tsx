@@ -102,14 +102,13 @@ export default function App() {
         </span>
       </header>
 
-      <p role="status" className={error || (run && !matched) ? 'status bad' : 'status'}>
+      {(!SAVED || error) && <p role="status" className={error || (run && !matched) ? 'status bad' : 'status'}>
         {error ||
-          (SAVED ? `Demo · ${data.total} made-up issues, saved from the backend · no live Jira connection`
-            : !run ? 'Nothing synced yet.'
+          (!run ? 'Nothing synced yet.'
             : run.status === 'failed' ? `Last sync failed, earlier data kept. ${run.error}`
             : `${data.demo ? 'Demo data' : 'Jira'} · ${run.stored} stored, ${run.source} at source · ${matched ? 'counts match' : 'counts differ'}`)}
         {!SAVED && run?.at && <span>{new Date(run.at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</span>}
-      </p>
+      </p>}
 
       <section className="hero">
         <h1>{data.done}<small> of {data.total} done</small></h1>
@@ -128,7 +127,7 @@ export default function App() {
           ))}
         </div>
         <p className="peek">
-          {peek ? <><b>{peek.key}</b> {peek.summary}</> : 'One square per issue, in key order. Filled is done, striped is in progress.'}
+          {peek ? <><b>{peek.key}</b> {peek.summary}</> : 'Filled is done, striped is in progress.'}
         </p>
       </section>
 
@@ -137,12 +136,10 @@ export default function App() {
         {!SAVED && <button onClick={importMoney} disabled={!data.total}>{money?.loaded ? 'Re-import finance files' : 'Load sample finance files'}</button>}
         {money?.loaded && (
           <>
-            {money.check && (
-              <p role="status" className={money.check.matches && !money.check.unknown_rows ? 'status' : 'status bad'}>
-                {money.check.matches
-                  ? `Matches the source files: cost ${rupees(money.check.source_cost)}, revenue ${rupees(money.check.source_revenue)}`
-                  : 'Stored figures differ from the source files. Import again.'}
-                {money.check.unknown_rows > 0 && ` · ${money.check.unknown_rows} rows point to issues Jira does not have`}
+            {money.check && (!money.check.matches || money.check.unknown_rows > 0) && (
+              <p role="status" className="status bad">
+                {!money.check.matches && 'Stored figures differ from the source files. Import again.'}
+                {money.check.unknown_rows > 0 && ` ${money.check.unknown_rows} rows point to issues Jira does not have`}
               </p>
             )}
             <div className="table">
