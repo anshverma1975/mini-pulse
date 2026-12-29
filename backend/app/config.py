@@ -14,5 +14,7 @@ if not re.fullmatch(r"[A-Z][A-Z0-9_]+", PROJECT):  # used inside the Jira query,
     raise ValueError("JIRA_PROJECT must be a project key such as SE")
 RATE = os.getenv("HOURLY_RATE", "500")
 DATABASE_URL = os.getenv("DATABASE_URL") or f"sqlite:///{Path(__file__).resolve().parents[1] / 'pulse.db'}"
+# neon gives postgresql://, but sqlalchemy needs to know we use psycopg 3
+DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+psycopg://", 1)
 REDIS_URL = os.getenv("REDIS_URL", "redis://localhost:6379/0")
 DEMO = not CLIENT_ID

@@ -46,6 +46,11 @@ Then open http://localhost:5173 and click **Sync now**.
 
 Don't commit `.env` or `pulse.db`, because the database has your tokens and issue titles in it.
 
+## Using PostgreSQL
+
+By default it uses SQLite. To use PostgreSQL, put the connection string in `DATABASE_URL` in
+`backend/.env` and run `.venv\Scripts\alembic upgrade head`. I tried it with a free Neon database.
+
 ## What is where
 
 - `app/service.py` : logging in with Jira (OAuth) and refreshing the token
@@ -72,5 +77,4 @@ If you already had a database from before the money part, run `.venv\Scripts\ale
 
 - There are no user accounts, so only run the backend on your own computer.
 - Every sync reads the whole project again.
-- I have only used SQLite. I haven't tried it with PostgreSQL yet, and I haven't run the Celery
-  schedule because it needs Redis.
+- I haven't run the Celery schedule yet because it needs Redis.
