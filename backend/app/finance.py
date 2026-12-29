@@ -52,7 +52,7 @@ def write_sample(db: Session) -> None:
         out = csv.writer(file)
         out.writerow(["invoice_id", "epic_key", "amount"])
         for n, epic in enumerate(i for i in issues if i.issue_type == "Epic"):
-            out.writerow([f"INV{n + 1}", epic.key, ("18000.00", "9000.00", "24000.00")[n % 3]])
+            out.writerow([f"INV{n + 1}", epic.key, ("18000.00", "7500.00", "26000.00", "12000.00", "31000.00", "5000.00", "15500.00")[n % 7]])
 
 
 def read(name: str) -> list[dict]:

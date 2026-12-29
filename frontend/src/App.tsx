@@ -143,17 +143,18 @@ export default function App() {
             )}
             <div className="table">
               <table className="money">
-                <thead><tr><th>Epic</th><th>Name</th><th>Revenue</th><th>Cost</th><th>Margin</th></tr></thead>
+                <thead><tr><th>Epic</th><th>Name</th><th>Revenue</th><th>Cost</th><th>Margin</th><th>Margin %</th></tr></thead>
                 <tbody>
                   {money.epics.map((e) => (
                     <tr key={e.key ?? 'none'}>
                       <td className="mono">{e.key ?? '—'}</td><td>{e.name}</td>
                       <td>{rupees(e.revenue)}</td><td>{rupees(e.cost)}</td>
                       <td className={e.margin < 0 ? 'loss' : ''}>{rupees(e.margin)}</td>
+                      <td className={e.margin < 0 ? 'loss' : ''}>{e.revenue ? `${pct(e.margin, e.revenue)}%` : '—'}</td>
                     </tr>
                   ))}
                 </tbody>
-                <tfoot><tr><th /><th>Total</th><th>{rupees(money.revenue)}</th><th>{rupees(money.cost)}</th><th>{rupees(money.margin)}</th></tr></tfoot>
+                <tfoot><tr><th /><th>Total</th><th>{rupees(money.revenue)}</th><th>{rupees(money.cost)}</th><th>{rupees(money.margin)}</th><th>{pct(money.margin, money.revenue)}%</th></tr></tfoot>
               </table>
             </div>
           </>

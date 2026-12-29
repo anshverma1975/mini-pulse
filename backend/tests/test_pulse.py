@@ -30,7 +30,7 @@ def stored():
 def test_reads_every_page_and_matches_source():
     with SessionLocal() as db:
         run = run_sync(db, client(demo.handler))
-    assert (run.status, run.stored_count, run.source_count) == ("ok", 80, 80)
+    assert (run.status, run.stored_count, run.source_count) == ("ok", 120, 120)
 
 
 def test_waits_as_long_as_retry_after_says():
@@ -69,7 +69,7 @@ def test_failure_half_way_keeps_earlier_data():
     with SessionLocal() as db:
         run = run_sync(db, client(breaks_on_page_two))
     assert run.status == "failed" and "400" in run.error
-    assert len(stored()) == 80
+    assert len(stored()) == 120
 
 
 def test_removes_issues_deleted_in_jira():

@@ -19,7 +19,7 @@ def test_totals_match_the_source_to_the_paisa(api):
     assert body["check"]["matches"] and body["check"]["unknown_rows"] == 0
     assert body["cost"] == body["check"]["source_cost"]
     assert sum(e["revenue"] for e in body["epics"]) == body["revenue"]
-    assert len(body["epics"]) == 4
+    assert len(body["epics"]) == 12
 
 
 def test_importing_twice_does_not_double_the_money(api):

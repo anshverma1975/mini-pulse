@@ -2,40 +2,55 @@
  "demo": true,
  "connected": true,
  "rate": 500.0,
- "total": 80,
- "done": 40,
- "hours": 139.0,
- "cost": 69500.0,
+ "total": 120,
+ "done": 90,
+ "hours": 208.0,
+ "cost": 104000.0,
  "statuses": {
-  "In Progress": 20,
-  "Done": 40,
-  "To Do": 20
+  "Done": 90,
+  "To Do": 19,
+  "In Progress": 11
  },
  "members": [
   {
    "name": "Member 1",
+   "hours": 76.5,
+   "cost": 38250.0
+  },
+  {
+   "name": "Member 2",
+   "hours": 45.5,
+   "cost": 22750.0
+  },
+  {
+   "name": "Member 3",
    "hours": 30.0,
    "cost": 15000.0
   },
   {
-   "name": "Member 2",
-   "hours": 28.0,
-   "cost": 14000.0
-  },
-  {
-   "name": "Member 3",
-   "hours": 27.0,
-   "cost": 13500.0
-  },
-  {
    "name": "Member 4",
-   "hours": 26.0,
-   "cost": 13000.0
+   "hours": 16.0,
+   "cost": 8000.0
   },
   {
    "name": "Member 5",
-   "hours": 28.0,
-   "cost": 14000.0
+   "hours": 11.5,
+   "cost": 5750.0
+  },
+  {
+   "name": "Member 6",
+   "hours": 18.5,
+   "cost": 9250.0
+  },
+  {
+   "name": "Member 7",
+   "hours": 4.0,
+   "cost": 2000.0
+  },
+  {
+   "name": "Member 8",
+   "hours": 6.0,
+   "cost": 3000.0
   }
  ],
  "issues": [
@@ -43,9 +58,9 @@
    "key": "DEMO-1",
    "summary": "Accounts and sign-in",
    "type": "Epic",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 2",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
    "hours": 1.0
   },
   {
@@ -54,12 +69,201 @@
    "type": "Task",
    "status": "Done",
    "category": "done",
+   "member": "Member 3",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-100",
+   "summary": "Write tests for CSV upload",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
    "member": "Member 1",
-   "hours": 2.5
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-101",
+   "summary": "Mobile layout",
+   "type": "Epic",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-102",
+   "summary": "Write tests for progress form",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-103",
+   "summary": "Write tests for role checks",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 8",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-104",
+   "summary": "Write tests for profile page",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 7",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-105",
+   "summary": "Write tests for search",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 6",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-106",
+   "summary": "Write tests for notifications",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 4",
+   "hours": 4.0
+  },
+  {
+   "key": "DEMO-107",
+   "summary": "Write tests for export",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-108",
+   "summary": "Write tests for settings page",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-109",
+   "summary": "Write tests for dashboard",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 0.5
   },
   {
    "key": "DEMO-11",
-   "summary": "Test export",
+   "summary": "Mentor scheduling",
+   "type": "Epic",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 4.0
+  },
+  {
+   "key": "DEMO-110",
+   "summary": "Write tests for session booking",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 7",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-111",
+   "summary": "Data import",
+   "type": "Epic",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-112",
+   "summary": "Speed up login page",
+   "type": "Bug",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-113",
+   "summary": "Speed up calendar view",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 1",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-114",
+   "summary": "Speed up review queue",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-115",
+   "summary": "Speed up audit log",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 6",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-116",
+   "summary": "Speed up CSV upload",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 5",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-117",
+   "summary": "Speed up email reminders",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-118",
+   "summary": "Speed up progress form",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-119",
+   "summary": "Speed up role checks",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 6",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-12",
+   "summary": "Build settings page",
    "type": "Task",
    "status": "Done",
    "category": "done",
@@ -67,31 +271,31 @@
    "hours": 3.0
   },
   {
-   "key": "DEMO-12",
-   "summary": "Fix validation in settings page",
+   "key": "DEMO-120",
+   "summary": "Speed up profile page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
+   "status": "Done",
+   "category": "done",
    "member": "Member 3",
-   "hours": 0.5
+   "hours": 4.0
   },
   {
    "key": "DEMO-13",
-   "summary": "Add filters to dashboard",
+   "summary": "Build dashboard",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 4",
-   "hours": 1.0
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.5
   },
   {
    "key": "DEMO-14",
-   "summary": "Handle errors in session booking",
+   "summary": "Build session booking",
    "type": "Bug",
    "status": "Done",
    "category": "done",
-   "member": "Member 5",
-   "hours": 1.5
+   "member": "Member 1",
+   "hours": 2.0
   },
   {
    "key": "DEMO-15",
@@ -99,107 +303,107 @@
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 1",
-   "hours": 2.0
+   "member": "Member 7",
+   "hours": 0.5
   },
   {
    "key": "DEMO-16",
    "summary": "Test login page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
+   "status": "Done",
+   "category": "done",
    "member": "Member 2",
-   "hours": 2.5
+   "hours": 3.5
   },
   {
    "key": "DEMO-17",
-   "summary": "Fix validation in calendar view",
+   "summary": "Test calendar view",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
+   "status": "To Do",
+   "category": "new",
    "member": "Member 3",
-   "hours": 3.0
+   "hours": 0.0
   },
   {
    "key": "DEMO-18",
-   "summary": "Add filters to review queue",
+   "summary": "Test review queue",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-19",
+   "summary": "Test audit log",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 4",
-   "hours": 0.5
-  },
-  {
-   "key": "DEMO-19",
-   "summary": "Handle errors in audit log",
-   "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 5",
    "hours": 1.0
   },
   {
    "key": "DEMO-2",
-   "summary": "Fix validation in review queue",
+   "summary": "Build review queue",
    "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 3",
-   "hours": 1.5
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 7",
+   "hours": 1.0
   },
   {
    "key": "DEMO-20",
-   "summary": "Build CSV upload",
+   "summary": "Test CSV upload",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 1",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 6",
    "hours": 1.5
   },
   {
    "key": "DEMO-21",
-   "summary": "Mentor scheduling",
+   "summary": "Request handling",
    "type": "Epic",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 2",
-   "hours": 2.0
-  },
-  {
-   "key": "DEMO-22",
-   "summary": "Fix validation in progress form",
-   "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 3",
+   "member": "Member 1",
    "hours": 2.5
   },
   {
+   "key": "DEMO-22",
+   "summary": "Test progress form",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 7",
+   "hours": 0.5
+  },
+  {
    "key": "DEMO-23",
-   "summary": "Add filters to role checks",
+   "summary": "Test role checks",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 6",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-24",
+   "summary": "Test profile page",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 4",
-   "hours": 3.0
-  },
-  {
-   "key": "DEMO-24",
-   "summary": "Handle errors in profile page",
-   "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 5",
-   "hours": 0.5
+   "hours": 1.5
   },
   {
    "key": "DEMO-25",
-   "summary": "Build search",
+   "summary": "Test search",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 1",
-   "hours": 1.0
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 2",
+   "hours": 0.0
   },
   {
    "key": "DEMO-26",
@@ -207,161 +411,161 @@
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 2",
-   "hours": 1.5
-  },
-  {
-   "key": "DEMO-27",
-   "summary": "Fix validation in export",
-   "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 3",
+   "member": "Member 4",
    "hours": 2.0
   },
   {
-   "key": "DEMO-28",
-   "summary": "Add filters to settings page",
-   "type": "Bug",
-   "status": "To Do",
-   "category": "new",
+   "key": "DEMO-27",
+   "summary": "Test export",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
    "member": "Member 4",
    "hours": 2.5
   },
   {
-   "key": "DEMO-29",
-   "summary": "Handle errors in dashboard",
-   "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 5",
-   "hours": 3.0
+   "key": "DEMO-28",
+   "summary": "Test settings page",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.5
   },
   {
-   "key": "DEMO-3",
-   "summary": "Add filters to audit log",
+   "key": "DEMO-29",
+   "summary": "Test dashboard",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 4",
-   "hours": 2.0
+   "member": "Member 3",
+   "hours": 2.5
   },
   {
-   "key": "DEMO-30",
-   "summary": "Build session booking",
+   "key": "DEMO-3",
+   "summary": "Build audit log",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 1",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-30",
+   "summary": "Test session booking",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
    "hours": 0.5
   },
   {
    "key": "DEMO-31",
-   "summary": "Test password reset",
-   "type": "Task",
+   "summary": "Reports and admin",
+   "type": "Epic",
    "status": "Done",
    "category": "done",
-   "member": "Member 2",
-   "hours": 1.0
+   "member": "Member 1",
+   "hours": 3.5
   },
   {
    "key": "DEMO-32",
    "summary": "Fix validation in login page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 3",
-   "hours": 1.5
-  },
-  {
-   "key": "DEMO-33",
-   "summary": "Add filters to calendar view",
-   "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 4",
-   "hours": 2.0
-  },
-  {
-   "key": "DEMO-34",
-   "summary": "Handle errors in review queue",
-   "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 5",
-   "hours": 2.5
-  },
-  {
-   "key": "DEMO-35",
-   "summary": "Build audit log",
-   "type": "Bug",
    "status": "Done",
    "category": "done",
    "member": "Member 1",
-   "hours": 3.0
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-33",
+   "summary": "Fix validation in calendar view",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-34",
+   "summary": "Fix validation in review queue",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-35",
+   "summary": "Fix validation in audit log",
+   "type": "Bug",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.0
   },
   {
    "key": "DEMO-36",
-   "summary": "Test CSV upload",
+   "summary": "Fix validation in CSV upload",
    "type": "Task",
    "status": "To Do",
    "category": "new",
    "member": "Member 2",
-   "hours": 0.5
+   "hours": 0.0
   },
   {
    "key": "DEMO-37",
    "summary": "Fix validation in email reminders",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-38",
+   "summary": "Fix validation in progress form",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
    "member": "Member 3",
    "hours": 1.0
   },
   {
-   "key": "DEMO-38",
-   "summary": "Add filters to progress form",
-   "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 4",
-   "hours": 1.5
-  },
-  {
    "key": "DEMO-39",
-   "summary": "Handle errors in role checks",
+   "summary": "Fix validation in role checks",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 5",
+   "member": "Member 1",
    "hours": 2.0
   },
   {
    "key": "DEMO-4",
-   "summary": "Handle errors in CSV upload",
+   "summary": "Build CSV upload",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 5",
-   "hours": 2.5
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.5
   },
   {
    "key": "DEMO-40",
-   "summary": "Build profile page",
+   "summary": "Fix validation in profile page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 1",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
    "hours": 2.5
   },
   {
    "key": "DEMO-41",
-   "summary": "Request handling",
+   "summary": "Notifications",
    "type": "Epic",
-   "status": "In Progress",
-   "category": "indeterminate",
+   "status": "Done",
+   "category": "done",
    "member": "Member 2",
-   "hours": 3.0
+   "hours": 1.5
   },
   {
    "key": "DEMO-42",
@@ -370,43 +574,43 @@
    "status": "Done",
    "category": "done",
    "member": "Member 3",
-   "hours": 0.5
+   "hours": 2.5
   },
   {
    "key": "DEMO-43",
-   "summary": "Add filters to export",
+   "summary": "Fix validation in export",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 4",
-   "hours": 1.0
-  },
-  {
-   "key": "DEMO-44",
-   "summary": "Handle errors in settings page",
-   "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 5",
+   "member": "Member 1",
    "hours": 1.5
   },
   {
-   "key": "DEMO-45",
-   "summary": "Build dashboard",
-   "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 1",
-   "hours": 2.0
-  },
-  {
-   "key": "DEMO-46",
-   "summary": "Test session booking",
+   "key": "DEMO-44",
+   "summary": "Fix validation in settings page",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 2",
-   "hours": 2.5
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-45",
+   "summary": "Fix validation in dashboard",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-46",
+   "summary": "Fix validation in session booking",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 6",
+   "hours": 2.0
   },
   {
    "key": "DEMO-47",
@@ -414,107 +618,107 @@
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 3",
-   "hours": 3.0
+   "member": "Member 2",
+   "hours": 4.0
   },
   {
    "key": "DEMO-48",
    "summary": "Add filters to login page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 4",
-   "hours": 0.5
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 2.5
   },
   {
    "key": "DEMO-49",
-   "summary": "Handle errors in calendar view",
+   "summary": "Add filters to calendar view",
    "type": "Bug",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 5",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
    "hours": 1.0
   },
   {
    "key": "DEMO-5",
    "summary": "Build email reminders",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 1",
-   "hours": 3.0
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.0
   },
   {
    "key": "DEMO-50",
-   "summary": "Build review queue",
+   "summary": "Add filters to review queue",
    "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-51",
+   "summary": "Student onboarding",
+   "type": "Epic",
    "status": "Done",
    "category": "done",
    "member": "Member 1",
    "hours": 1.5
   },
   {
-   "key": "DEMO-51",
-   "summary": "Test audit log",
+   "key": "DEMO-52",
+   "summary": "Add filters to CSV upload",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 2",
-   "hours": 2.0
-  },
-  {
-   "key": "DEMO-52",
-   "summary": "Fix validation in CSV upload",
-   "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 3",
-   "hours": 2.5
+   "member": "Member 8",
+   "hours": 4.0
   },
   {
    "key": "DEMO-53",
    "summary": "Add filters to email reminders",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 4",
-   "hours": 3.0
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.0
   },
   {
    "key": "DEMO-54",
-   "summary": "Handle errors in progress form",
+   "summary": "Add filters to progress form",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 5",
-   "hours": 0.5
+   "member": "Member 6",
+   "hours": 2.5
   },
   {
    "key": "DEMO-55",
-   "summary": "Build role checks",
+   "summary": "Add filters to role checks",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-56",
+   "summary": "Add filters to profile page",
+   "type": "Bug",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 7",
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-57",
+   "summary": "Add filters to search",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 1",
-   "hours": 1.0
-  },
-  {
-   "key": "DEMO-56",
-   "summary": "Test profile page",
-   "type": "Bug",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 2",
-   "hours": 1.5
-  },
-  {
-   "key": "DEMO-57",
-   "summary": "Fix validation in search",
-   "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 3",
-   "hours": 2.0
+   "hours": 0.5
   },
   {
    "key": "DEMO-58",
@@ -522,53 +726,53 @@
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 4",
-   "hours": 2.5
+   "member": "Member 3",
+   "hours": 2.0
   },
   {
    "key": "DEMO-59",
-   "summary": "Handle errors in export",
-   "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 5",
-   "hours": 3.0
-  },
-  {
-   "key": "DEMO-6",
-   "summary": "Test progress form",
-   "type": "Task",
-   "status": "Done",
-   "category": "done",
-   "member": "Member 2",
-   "hours": 0.5
-  },
-  {
-   "key": "DEMO-60",
-   "summary": "Build settings page",
+   "summary": "Add filters to export",
    "type": "Task",
    "status": "To Do",
    "category": "new",
    "member": "Member 1",
-   "hours": 0.5
+   "hours": 0.0
   },
   {
-   "key": "DEMO-61",
-   "summary": "Reports and admin",
-   "type": "Epic",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 2",
-   "hours": 1.0
+   "key": "DEMO-6",
+   "summary": "Build progress form",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 5",
+   "hours": 0.0
   },
   {
-   "key": "DEMO-62",
-   "summary": "Fix validation in session booking",
+   "key": "DEMO-60",
+   "summary": "Add filters to settings page",
    "type": "Task",
    "status": "Done",
    "category": "done",
+   "member": "Member 2",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-61",
+   "summary": "Session booking",
+   "type": "Epic",
+   "status": "To Do",
+   "category": "new",
    "member": "Member 3",
-   "hours": 1.5
+   "hours": 0.0
+  },
+  {
+   "key": "DEMO-62",
+   "summary": "Add filters to session booking",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 7",
+   "hours": 2.0
   },
   {
    "key": "DEMO-63",
@@ -576,152 +780,152 @@
    "type": "Bug",
    "status": "Done",
    "category": "done",
-   "member": "Member 4",
-   "hours": 2.0
+   "member": "Member 2",
+   "hours": 2.5
   },
   {
    "key": "DEMO-64",
    "summary": "Handle errors in login page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 5",
-   "hours": 2.5
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 3.5
   },
   {
    "key": "DEMO-65",
-   "summary": "Build calendar view",
-   "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 1",
-   "hours": 3.0
-  },
-  {
-   "key": "DEMO-66",
-   "summary": "Test review queue",
+   "summary": "Handle errors in calendar view",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 2",
-   "hours": 0.5
+   "hours": 2.0
   },
   {
-   "key": "DEMO-67",
-   "summary": "Fix validation in audit log",
+   "key": "DEMO-66",
+   "summary": "Handle errors in review queue",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 3",
-   "hours": 1.0
+   "member": "Member 1",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-67",
+   "summary": "Handle errors in audit log",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 4.0
   },
   {
    "key": "DEMO-68",
-   "summary": "Add filters to CSV upload",
+   "summary": "Handle errors in CSV upload",
    "type": "Task",
    "status": "To Do",
    "category": "new",
    "member": "Member 4",
-   "hours": 1.5
+   "hours": 0.0
   },
   {
    "key": "DEMO-69",
    "summary": "Handle errors in email reminders",
    "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 5",
-   "hours": 2.0
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 1.5
   },
   {
    "key": "DEMO-7",
-   "summary": "Fix validation in role checks",
+   "summary": "Build role checks",
    "type": "Bug",
    "status": "Done",
    "category": "done",
-   "member": "Member 3",
-   "hours": 1.0
+   "member": "Member 2",
+   "hours": 0.5
   },
   {
    "key": "DEMO-70",
-   "summary": "Build progress form",
+   "summary": "Handle errors in progress form",
    "type": "Bug",
    "status": "Done",
    "category": "done",
-   "member": "Member 1",
-   "hours": 2.5
+   "member": "Member 6",
+   "hours": 4.0
   },
   {
    "key": "DEMO-71",
-   "summary": "Test role checks",
+   "summary": "Progress tracking",
+   "type": "Epic",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-72",
+   "summary": "Handle errors in profile page",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-73",
+   "summary": "Handle errors in search",
    "type": "Task",
    "status": "Done",
    "category": "done",
    "member": "Member 2",
-   "hours": 3.0
-  },
-  {
-   "key": "DEMO-72",
-   "summary": "Fix validation in profile page",
-   "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 3",
-   "hours": 0.5
-  },
-  {
-   "key": "DEMO-73",
-   "summary": "Add filters to search",
-   "type": "Task",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 4",
-   "hours": 1.0
+   "hours": 1.5
   },
   {
    "key": "DEMO-74",
    "summary": "Handle errors in notifications",
    "type": "Task",
-   "status": "Done",
-   "category": "done",
+   "status": "In Progress",
+   "category": "indeterminate",
    "member": "Member 5",
-   "hours": 1.5
+   "hours": 1.0
   },
   {
    "key": "DEMO-75",
-   "summary": "Build export",
+   "summary": "Handle errors in export",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 1",
-   "hours": 2.0
+   "member": "Member 2",
+   "hours": 0.5
   },
   {
    "key": "DEMO-76",
-   "summary": "Test settings page",
+   "summary": "Handle errors in settings page",
    "type": "Task",
-   "status": "To Do",
-   "category": "new",
+   "status": "In Progress",
+   "category": "indeterminate",
    "member": "Member 2",
    "hours": 2.5
   },
   {
    "key": "DEMO-77",
-   "summary": "Fix validation in dashboard",
+   "summary": "Handle errors in dashboard",
    "type": "Bug",
-   "status": "In Progress",
-   "category": "indeterminate",
-   "member": "Member 3",
-   "hours": 3.0
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 2.0
   },
   {
    "key": "DEMO-78",
-   "summary": "Add filters to session booking",
+   "summary": "Handle errors in session booking",
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 4",
-   "hours": 0.5
+   "member": "Member 5",
+   "hours": 2.5
   },
   {
    "key": "DEMO-79",
@@ -729,42 +933,213 @@
    "type": "Task",
    "status": "Done",
    "category": "done",
-   "member": "Member 5",
-   "hours": 1.0
-  },
-  {
-   "key": "DEMO-8",
-   "summary": "Add filters to profile page",
-   "type": "Task",
-   "status": "To Do",
-   "category": "new",
-   "member": "Member 4",
-   "hours": 1.5
-  },
-  {
-   "key": "DEMO-80",
-   "summary": "Build login page",
-   "type": "Task",
-   "status": "To Do",
-   "category": "new",
    "member": "Member 1",
    "hours": 1.5
   },
   {
-   "key": "DEMO-9",
-   "summary": "Handle errors in search",
+   "key": "DEMO-8",
+   "summary": "Build profile page",
    "type": "Task",
    "status": "In Progress",
    "category": "indeterminate",
+   "member": "Member 1",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-80",
+   "summary": "Redesign login page",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-81",
+   "summary": "Search and filters",
+   "type": "Epic",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-82",
+   "summary": "Redesign review queue",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-83",
+   "summary": "Redesign audit log",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 3",
+   "hours": 3.5
+  },
+  {
+   "key": "DEMO-84",
+   "summary": "Redesign CSV upload",
+   "type": "Bug",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 4",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-85",
+   "summary": "Redesign email reminders",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-86",
+   "summary": "Redesign progress form",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
    "member": "Member 5",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-87",
+   "summary": "Redesign role checks",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-88",
+   "summary": "Redesign profile page",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-89",
+   "summary": "Redesign search",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-9",
+   "summary": "Build search",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-90",
+   "summary": "Redesign notifications",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-91",
+   "summary": "Audit and security",
+   "type": "Epic",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-92",
+   "summary": "Redesign settings page",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-93",
+   "summary": "Redesign dashboard",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 6",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-94",
+   "summary": "Redesign session booking",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-95",
+   "summary": "Redesign password reset",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-96",
+   "summary": "Write tests for login page",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
    "hours": 2.0
+  },
+  {
+   "key": "DEMO-97",
+   "summary": "Write tests for calendar view",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-98",
+   "summary": "Write tests for review queue",
+   "type": "Bug",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-99",
+   "summary": "Write tests for audit log",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 1.5
   }
  ],
  "last_sync": {
   "status": "ok",
   "error": null,
-  "source": 80,
-  "stored": 80,
-  "at": "2026-12-29T11:39:16.380115Z"
+  "source": 120,
+  "stored": 120,
+  "at": "2026-12-29T11:41:44.363887Z"
  }
 }
