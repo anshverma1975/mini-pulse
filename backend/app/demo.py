@@ -1,8 +1,11 @@
 """Fake Jira for the demo and the tests."""
 import httpx
 
-TITLES = ["Sign-in with OAuth", "Mentor calendar", "Request review queue", "Audit log filters",
-          "CSV onboarding", "Session reminders", "Progress report form", "Role checks"]
+EPICS = ["Accounts and sign-in", "Mentor scheduling", "Request handling", "Reports and admin"]
+ACTIONS = ["Build", "Test", "Fix validation in", "Add filters to", "Handle errors in"]
+AREAS = ["login page", "calendar view", "review queue", "audit log", "CSV upload",
+         "email reminders", "progress form", "role checks", "profile page", "search",
+         "notifications", "export", "settings page", "dashboard", "session booking", "password reset"]
 STATUSES = [("To Do", "new"), ("In Progress", "indeterminate"), ("Done", "done"), ("Done", "done")]
 
 
@@ -12,7 +15,7 @@ def issue(n: int) -> dict:
     result = {
         "id": str(10000 + n), "key": f"DEMO-{n}",
         "fields": {
-            "summary": f"{TITLES[n % len(TITLES)]} (sample {n})",
+            "summary": f"{ACTIONS[n % len(ACTIONS)]} {AREAS[n % len(AREAS)]}",
             "issuetype": {"name": "Bug" if n % 7 == 0 else "Task"},
             "status": {"name": status, "statusCategory": {"key": category}},
             "assignee": {"accountId": f"acc-{n % 5}", "displayName": "Never Stored"},
@@ -22,6 +25,7 @@ def issue(n: int) -> dict:
     }
     if n == epic:
         result["fields"]["issuetype"] = {"name": "Epic"}
+        result["fields"]["summary"] = EPICS[(n - 1) // 20]
     else:
         result["fields"]["parent"] = {"key": f"DEMO-{epic}"}
     return result

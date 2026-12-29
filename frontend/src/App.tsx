@@ -91,7 +91,7 @@ export default function App() {
     <main>
       <header>
         <b className="brand">mini-pulse</b>
-        <nav><a href="#money">Money</a><a href="#people">People</a><a href="#issues">Issues</a></nav>
+        <nav><a href="#money">Revenue</a><a href="#people">Team</a><a href="#issues">Issues</a></nav>
         <span className="actions">
           {SAVED ? <a className="button ghost" href={REPO}>Code</a> : (
             <>
@@ -113,8 +113,7 @@ export default function App() {
       <section className="hero">
         <h1>{data.done}<small> of {data.total} done</small></h1>
         <p>
-          {data.total - data.done} still open.{' '}
-          {money?.loaded ? `Margin ${rupees(money.margin)} on sample finance figures.` : 'Load the sample finance files to see cost and revenue.'}
+          {data.total - data.done} open{money?.loaded && ` · Margin ${rupees(money.margin)}`}
         </p>
       </section>
 
@@ -127,12 +126,12 @@ export default function App() {
           ))}
         </div>
         <p className="peek">
-          {peek ? <><b>{peek.key}</b> {peek.summary}</> : 'Filled is done, striped is in progress.'}
+          {peek ? <><b>{peek.key}</b> {peek.summary}</> : <><span className="cell mini done" />Done <span className="cell mini indeterminate" />In progress <span className="cell mini new" />To do</>}
         </p>
       </section>
 
       <section id="money">
-        <h2>Money <small>sample figures, not real</small></h2>
+        <h2>Cost and revenue <small>sample data</small></h2>
         {!SAVED && <button onClick={importMoney} disabled={!data.total}>{money?.loaded ? 'Re-import finance files' : 'Load sample finance files'}</button>}
         {money?.loaded && (
           <>
@@ -162,7 +161,7 @@ export default function App() {
       </section>
 
       <section id="people">
-        <h2>Who has what</h2>
+        <h2>Team</h2>
         {people.map((p) => (
           <button key={p.name} className="person" aria-pressed={person === p.name}
             onClick={() => setPerson(person === p.name ? '' : p.name)}>
