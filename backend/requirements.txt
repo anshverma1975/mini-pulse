@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+httpx
+celery[redis]
+psycopg[binary]
+python-dotenv
+pytest

@@ -1,0 +1,770 @@
+{
+ "demo": true,
+ "connected": true,
+ "rate": 500.0,
+ "total": 80,
+ "done": 40,
+ "hours": 139.0,
+ "cost": 69500.0,
+ "statuses": {
+  "In Progress": 20,
+  "Done": 40,
+  "To Do": 20
+ },
+ "members": [
+  {
+   "name": "Member 1",
+   "hours": 30.0,
+   "cost": 15000.0
+  },
+  {
+   "name": "Member 2",
+   "hours": 28.0,
+   "cost": 14000.0
+  },
+  {
+   "name": "Member 3",
+   "hours": 27.0,
+   "cost": 13500.0
+  },
+  {
+   "name": "Member 4",
+   "hours": 26.0,
+   "cost": 13000.0
+  },
+  {
+   "name": "Member 5",
+   "hours": 28.0,
+   "cost": 14000.0
+  }
+ ],
+ "issues": [
+  {
+   "key": "DEMO-1",
+   "summary": "Mentor calendar (sample 1)",
+   "type": "Epic",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-10",
+   "summary": "Request review queue (sample 10)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-11",
+   "summary": "Audit log filters (sample 11)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-12",
+   "summary": "CSV onboarding (sample 12)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-13",
+   "summary": "Session reminders (sample 13)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 4",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-14",
+   "summary": "Progress report form (sample 14)",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-15",
+   "summary": "Role checks (sample 15)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-16",
+   "summary": "Sign-in with OAuth (sample 16)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 2",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-17",
+   "summary": "Mentor calendar (sample 17)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 3",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-18",
+   "summary": "Request review queue (sample 18)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-19",
+   "summary": "Audit log filters (sample 19)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-2",
+   "summary": "Request review queue (sample 2)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-20",
+   "summary": "CSV onboarding (sample 20)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 1",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-21",
+   "summary": "Session reminders (sample 21)",
+   "type": "Epic",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-22",
+   "summary": "Progress report form (sample 22)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-23",
+   "summary": "Role checks (sample 23)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-24",
+   "summary": "Sign-in with OAuth (sample 24)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 5",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-25",
+   "summary": "Mentor calendar (sample 25)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 1",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-26",
+   "summary": "Request review queue (sample 26)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-27",
+   "summary": "Audit log filters (sample 27)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-28",
+   "summary": "CSV onboarding (sample 28)",
+   "type": "Bug",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 4",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-29",
+   "summary": "Session reminders (sample 29)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 5",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-3",
+   "summary": "Audit log filters (sample 3)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-30",
+   "summary": "Progress report form (sample 30)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-31",
+   "summary": "Role checks (sample 31)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-32",
+   "summary": "Sign-in with OAuth (sample 32)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-33",
+   "summary": "Mentor calendar (sample 33)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 4",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-34",
+   "summary": "Request review queue (sample 34)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-35",
+   "summary": "Audit log filters (sample 35)",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-36",
+   "summary": "CSV onboarding (sample 36)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 2",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-37",
+   "summary": "Session reminders (sample 37)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 3",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-38",
+   "summary": "Progress report form (sample 38)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-39",
+   "summary": "Role checks (sample 39)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-4",
+   "summary": "CSV onboarding (sample 4)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 5",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-40",
+   "summary": "Sign-in with OAuth (sample 40)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-41",
+   "summary": "Mentor calendar (sample 41)",
+   "type": "Epic",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-42",
+   "summary": "Request review queue (sample 42)",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-43",
+   "summary": "Audit log filters (sample 43)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-44",
+   "summary": "CSV onboarding (sample 44)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 5",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-45",
+   "summary": "Session reminders (sample 45)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 1",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-46",
+   "summary": "Progress report form (sample 46)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-47",
+   "summary": "Role checks (sample 47)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-48",
+   "summary": "Sign-in with OAuth (sample 48)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 4",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-49",
+   "summary": "Mentor calendar (sample 49)",
+   "type": "Bug",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 5",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-5",
+   "summary": "Session reminders (sample 5)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 1",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-50",
+   "summary": "Request review queue (sample 50)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-51",
+   "summary": "Audit log filters (sample 51)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-52",
+   "summary": "CSV onboarding (sample 52)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-53",
+   "summary": "Session reminders (sample 53)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 4",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-54",
+   "summary": "Progress report form (sample 54)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-55",
+   "summary": "Role checks (sample 55)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-56",
+   "summary": "Sign-in with OAuth (sample 56)",
+   "type": "Bug",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 2",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-57",
+   "summary": "Mentor calendar (sample 57)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 3",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-58",
+   "summary": "Request review queue (sample 58)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-59",
+   "summary": "Audit log filters (sample 59)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-6",
+   "summary": "Progress report form (sample 6)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-60",
+   "summary": "CSV onboarding (sample 60)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 1",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-61",
+   "summary": "Session reminders (sample 61)",
+   "type": "Epic",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 2",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-62",
+   "summary": "Progress report form (sample 62)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-63",
+   "summary": "Role checks (sample 63)",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-64",
+   "summary": "Sign-in with OAuth (sample 64)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 5",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-65",
+   "summary": "Mentor calendar (sample 65)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 1",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-66",
+   "summary": "Request review queue (sample 66)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-67",
+   "summary": "Audit log filters (sample 67)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-68",
+   "summary": "CSV onboarding (sample 68)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 4",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-69",
+   "summary": "Session reminders (sample 69)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 5",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-7",
+   "summary": "Role checks (sample 7)",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 3",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-70",
+   "summary": "Progress report form (sample 70)",
+   "type": "Bug",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-71",
+   "summary": "Role checks (sample 71)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 2",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-72",
+   "summary": "Sign-in with OAuth (sample 72)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 3",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-73",
+   "summary": "Mentor calendar (sample 73)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 4",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-74",
+   "summary": "Request review queue (sample 74)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-75",
+   "summary": "Audit log filters (sample 75)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 1",
+   "hours": 2.0
+  },
+  {
+   "key": "DEMO-76",
+   "summary": "CSV onboarding (sample 76)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 2",
+   "hours": 2.5
+  },
+  {
+   "key": "DEMO-77",
+   "summary": "Session reminders (sample 77)",
+   "type": "Bug",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 3",
+   "hours": 3.0
+  },
+  {
+   "key": "DEMO-78",
+   "summary": "Progress report form (sample 78)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 4",
+   "hours": 0.5
+  },
+  {
+   "key": "DEMO-79",
+   "summary": "Role checks (sample 79)",
+   "type": "Task",
+   "status": "Done",
+   "category": "done",
+   "member": "Member 5",
+   "hours": 1.0
+  },
+  {
+   "key": "DEMO-8",
+   "summary": "Sign-in with OAuth (sample 8)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 4",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-80",
+   "summary": "Sign-in with OAuth (sample 80)",
+   "type": "Task",
+   "status": "To Do",
+   "category": "new",
+   "member": "Member 1",
+   "hours": 1.5
+  },
+  {
+   "key": "DEMO-9",
+   "summary": "Mentor calendar (sample 9)",
+   "type": "Task",
+   "status": "In Progress",
+   "category": "indeterminate",
+   "member": "Member 5",
+   "hours": 2.0
+  }
+ ],
+ "last_sync": {
+  "status": "ok",
+  "error": null,
+  "source": 80,
+  "stored": 80,
+  "at": "2026-12-29T10:17:04.615585Z"
+ }
+}

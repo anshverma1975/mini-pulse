@@ -1,0 +1,9 @@
+.env
+*.db
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+sample_finance/
+.vercel/
