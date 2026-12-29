@@ -51,6 +51,18 @@ Don't commit `.env` or `pulse.db`, because the database has your tokens and issu
 By default it uses SQLite. To use PostgreSQL, put the connection string in `DATABASE_URL` in
 `backend/.env` and run `.venv\Scripts\alembic upgrade head`. I tried it with a free Neon database.
 
+## Auto sync with Celery
+
+Put your Redis URL in `REDIS_URL` (I used a free Upstash one), then run these in two terminals inside
+`backend`:
+
+```powershell
+.venv\Scripts\celery -A app.worker worker --pool=solo
+.venv\Scripts\celery -A app.worker beat
+```
+
+It syncs every 15 minutes.
+
 ## What is where
 
 - `app/service.py` : logging in with Jira (OAuth) and refreshing the token
@@ -77,4 +89,3 @@ If you already had a database from before the money part, run `.venv\Scripts\ale
 
 - There are no user accounts, so only run the backend on your own computer.
 - Every sync reads the whole project again.
-- I haven't run the Celery schedule yet because it needs Redis.
