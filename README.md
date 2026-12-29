@@ -8,6 +8,8 @@ I used FastAPI, SQLAlchemy, Alembic and Celery for the backend, and React with T
 
 ## Demo
 
+Live demo: https://mini-pulse-mauve.vercel.app/
+
 The hosted demo only has the frontend. It shows fake data which I saved from the backend into
 `frontend/public/demo/`, so it is not connected to any Jira.
 
@@ -82,6 +84,7 @@ The money data is **not real**. Jira doesn't have cost or revenue, so after a sy
 **Load sample finance files** button makes two fake CSV files (timesheets and invoices) in
 `backend/sample_finance/`. These are added up for each epic, and the totals are checked against the
 files. You can edit the files and import again to see the numbers change.
+The table also shows the margin as a percentage for each epic.
 
 If you already had a database from before the money part, run `.venv\Scripts\alembic upgrade head`.
 
